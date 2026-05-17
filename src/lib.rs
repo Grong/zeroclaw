@@ -64,7 +64,7 @@ pub(crate) mod hardware;
 #[cfg(feature = "agent-runtime")]
 pub(crate) mod health;
 #[cfg(feature = "agent-runtime")]
-pub(crate) mod heartbeat;
+pub mod heartbeat;
 #[cfg(feature = "agent-runtime")]
 pub mod hooks;
 #[cfg(feature = "agent-runtime")]
@@ -86,7 +86,7 @@ pub mod rag;
 #[cfg(feature = "agent-runtime")]
 pub mod routines;
 #[cfg(feature = "agent-runtime")]
-pub(crate) mod security;
+pub mod security;
 #[cfg(feature = "agent-runtime")]
 pub(crate) mod service;
 #[cfg(feature = "agent-runtime")]
